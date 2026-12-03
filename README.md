@@ -8,8 +8,8 @@
   <a href="https://t.me/trasher_88">
     <img src="https://img.shields.io/badge/Telegram-166ab8?style=for-the-badge&logo=telegram&logoColor=white">
   </a>
-  <a href="https://vk.com/trasher6">
-    <img src="https://img.shields.io/badge/VK-166ab8?style=for-the-badge&logo=vk&logoColor=white">
+  <a href="https://www.linkedin.com/in/ivan-vikulov">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="https://stepik.org/users/359891546/profile">
     <img src="https://img.shields.io/badge/Stepik-000000?style=for-the-badge&logo=Stepik&logoColor=white">
