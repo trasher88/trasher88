@@ -94,7 +94,7 @@
 
 | Проект | Архитектура и функциональность | Технологий стек | 
 | ----------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ |
-| [**ML Engineering Lab**](https://github.com/trasher88/ml-engineering-lab) | **Applied AI / ML Engineering.**. Модульная архитектура полного исследовательского ML-цикла: сбор и подготовка данных, обучение и сравнительная оценка классических и нейросетевых моделей, построение поисковых пайплайнов BM25 / Vector / Hybrid (RRF), RAG с проверяемыми источниками (provenance). Эксперименты по адаптации Qwen2.5 через SFT/LoRA и DPO. Отдельный эксплуатационный контур: унифицированная оценка качества, диагностика, REST API на FastAPI с демонстрационным backend, Docker, автоматизированное тестирование и CI/CD, MLflow Tracking, воспроизводимая офлайн-демонстрация. | Python · PyTorch · scikit-learn · Transformers · RAG · FastAPI · Docker · MLflow · pytest · GitHub Actions |
+| [**ML Engineering Lab**](https://github.com/trasher88/ml-engineering-lab) | **Applied AI / ML Engineering.** Модульная архитектура полного исследовательского ML-цикла: сбор и подготовка данных, обучение и сравнительная оценка классических и нейросетевых моделей, построение поисковых пайплайнов BM25 / Vector / Hybrid (RRF), RAG с проверяемыми источниками (provenance). Эксперименты по адаптации Qwen2.5 через SFT/LoRA и DPO. Отдельный эксплуатационный контур: унифицированная оценка качества, диагностика, REST API на FastAPI с демонстрационным backend, Docker, автоматизированное тестирование и CI/CD, MLflow Tracking, воспроизводимая офлайн-демонстрация. | Python · PyTorch · scikit-learn · Transformers · RAG · FastAPI · Docker · MLflow · pytest · GitHub Actions |
 |  **[FinAssist QA Platform](https://github.com/trasher88/finassist-qa-platform)** | **AI Automation / LLM Applications.** Прототип автоматизации процессов финтех-поддержки: классификация и маршрутизация запросов, RAG, имитация вызова инструментов, структурированные ответы, контроль безопасности и автоматизированная оценка качества. | Python · FastAPI · Pydantic · OpenAI API · pytest |
 |  **[DataViz Detective](https://github.com/trasher88/data-viz-detective)** | **Data Engineering / Automation.** Автоматизированный сбор и анализ вакансий hh.ru, нормализация данных, хранение в БД, аналитический дашборд, Telegram-бот и регулярное обновление информации.  | Python · REST API · SQLite · SQLAlchemy · Streamlit · Plotly |
 |  **[NFL AI Assistant](https://github.com/trasher88/NFL-AI-Assistant)** | **Predictive Analytics / Decision Systems.** Автоматизированная обработка спортивной статистики, вероятностное прогнозирование, сохранение прогнозов и анализ качества модели. | Python · Pandas · scikit-learn · SQLite · PySide6|
@@ -119,7 +119,6 @@
 | **Additional Development** | C/C++, Kotlin, Android SDK |
 
 ### AI / LLM / Automation
-
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG-263759?style=for-the-badge)
@@ -129,7 +128,6 @@
 ![Telegram](https://img.shields.io/badge/Telegram_Bot_API-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
 
 ### Backend & Databases
-
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
@@ -138,7 +136,6 @@
 ![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge)
 
 ### Machine Learning & Data
-
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
@@ -147,7 +144,6 @@
 ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
 
 ### Engineering & Infrastructure
-
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -155,6 +151,11 @@
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![Caddy](https://img.shields.io/badge/Caddy-1F88C0?style=for-the-badge&logo=caddy&logoColor=white)
+
+### Android-разработка
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF.svg?style=for-the-badge&logo=Kotlin&logoColor=white)
+![Android-Studio](https://img.shields.io/badge/Android%20Studio-3DDC84.svg?style=for-the-badge&logo=Android-Studio&logoColor=white)
+![IntelliJ](https://img.shields.io/badge/IntelliJ%20IDEA-000000.svg?style=for-the-badge&logo=IntelliJ-IDEA&logoColor=white)
 
 ---
 
