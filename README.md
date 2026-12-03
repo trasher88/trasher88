@@ -1,6 +1,6 @@
 <div align="center">
     <h1>Привет, я Иван! </h1>
-    <h2>AI Automation · Applied AI / LLM · Python Engineering</h2>
+    <h2>AI Automation · Applied AI / LLM · Python</h2>
     <img src="images/me.gif" width="400px">
 </div>
 
