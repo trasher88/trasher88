@@ -36,6 +36,129 @@
 
 Мой инженерный подход - разработка контролируемых, воспроизводимых и сопровождаемых программных решений с понятной архитектурой, документированными интерфейсами и проверяемыми результатами.
 
+## Основные направления деятельности
+### AI Automation Engineering
+- Автоматизация инженерных и бизнес-процессов
+- Разработка многоэтапных программных сценариев и пайплайнов
+- Интеграция AI-компонентов в прикладные программные системы
+- Интеграция внешних API и внутренних сервисов
+- Автоматизация обработки запросов, документов и данных
+- Разработка Telegram-ботов и систем уведомлений
+- Событийная автоматизация и обработка Webhooks
+- Автоматизация мониторинга и формирования отчётности
+
+### Applied AI / LLM Engineering
+- Проектирование архитектуры LLM-приложений
+- Разработка RAG-пайплайнов
+- Полнотекстовый, векторный и гибридный поиск
+- Маршрутизация и классификация пользовательских запросов
+- Prompt Engineering
+- Function Calling и имитация вызова внешних инструментов
+- Формирование и валидация структурированных ответов
+- Автоматизированная оценка качества AI-систем
+- Регрессионное тестирование
+- Механизмы безопасности, ограничения и контроль ответов
+
+### Python / Backend Engineering
+- Разработка REST API и backend-сервисов
+- Проектирование модульной архитектуры приложений
+- Интеграция программных компонентов
+- Работа с реляционными базами данных
+- Валидация и преобразование данных
+- Обработка ошибок и журналирование
+- Разработка CLI-инструментов
+- Развёртывание и сопровождение сервисов в Linux
+
+### Data Engineering & Automation
+- Автоматизированный сбор данных из внешних источников
+- Разработка ETL-пайплайнов
+- Очистка, нормализация и структурирование данных
+- Организация хранения и обработки информации
+- Аналитические системы и интерактивные дашборды
+- Автоматизированный мониторинг данных и оповещение
+
+### Software Quality & Reliability
+- Автоматизированное тестирование программных компонентов
+- Unit, Integration, Regression и Smoke Testing
+- Code Review и анализ программного кода
+- Контейнеризация приложений
+- CI-пайплайны
+- Диагностика программных систем
+- Воспроизводимость экспериментов
+- Разработка технической документации
+- Анализ рисков и безопасности
+
+---
+
+## Инженерные проекты
+
+| Проект | Архитектура и функциональность | Технологий стек | 
+| ----------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ |
+| [**ML Engineering Lab**](https://github.com/trasher88/ml-engineering-lab) | **Applied AI / ML Engineering.**. Модульная архитектура полного исследовательского ML-цикла: сбор и подготовка данных, обучение и сравнительная оценка классических и нейросетевых моделей, построение поисковых пайплайнов BM25 / Vector / Hybrid (RRF), RAG с проверяемыми источниками (provenance). Эксперименты по адаптации Qwen2.5 через SFT/LoRA и DPO. Отдельный эксплуатационный контур: унифицированная оценка качества, диагностика, REST API на FastAPI с демонстрационным backend, Docker, автоматизированное тестирование и CI/CD, MLflow Tracking, воспроизводимая офлайн-демонстрация. | Python · PyTorch · scikit-learn · Transformers · RAG · FastAPI · Docker · MLflow · pytest · GitHub Actions |
+|  **[FinAssist QA Platform](https://github.com/trasher88/finassist-qa-platform)** | **AI Automation / LLM Applications.** Прототип автоматизации процессов финтех-поддержки: классификация и маршрутизация запросов, RAG, имитация вызова инструментов, структурированные ответы, контроль безопасности и автоматизированная оценка качества. | Python · FastAPI · Pydantic · OpenAI API · pytest |
+|  **[DataViz Detective](https://github.com/trasher88/data-viz-detective)** | **Data Engineering / Automation.** Автоматизированный сбор и анализ вакансий hh.ru, нормализация данных, хранение в БД, аналитический дашборд, Telegram-бот и регулярное обновление информации.  | Python · REST API · SQLite · SQLAlchemy · Streamlit · Plotly |
+|  **[NFL AI Assistant](https://github.com/trasher88/NFL-AI-Assistant)** | **Predictive Analytics / Decision Systems.** Автоматизированная обработка спортивной статистики, вероятностное прогнозирование, сохранение прогнозов и анализ качества модели. | Python · Pandas · scikit-learn · SQLite · PySide6|
+|  **[CVE Threat Intelligence Dashboard](https://github.com/trasher88/CVE-Threat-Intelligence-Dashboard)** | **ETL / Monitoring.** Автоматизация мониторинга уязвимостей: получение данных NVD, преобразование и хранение информации, анализ критичности, визуализация и отправка уведомлений.  | Python · NVD API · Pandas · SQLite · Streamlit · Telegram Bot API |
+
+
+## Технические компетенции
+
+| Направление | Технологии и навыки |
+|---|---|
+| **AI Automation** | API Integration, Workflow Automation, Webhooks, Event-driven Processing, Task Scheduling, Telegram Bots |
+| **Applied AI / LLM** | LLM, RAG, OpenAI API, Prompt Engineering, Function Calling, Structured Outputs, AI Evaluation |
+| **Information Retrieval** | BM25, Embeddings, Vector Search, Hybrid Search, RRF, Cosine Similarity, Recall@K, MRR@K |
+| **Python / Backend** | Python, FastAPI, Pydantic, Uvicorn, REST API, JSON, Swagger / OpenAPI |
+| **Data Engineering** | ETL, Pandas, NumPy, SQL, SQLite, SQLAlchemy |
+| **Machine Learning** | scikit-learn, PyTorch, Transformers, Hugging Face, LoRA, MLflow |
+| **Testing & Quality** | pytest, Unit Testing, Integration Testing, Regression Testing, Smoke Testing, Code Review |
+| **Infrastructure** | Linux, Docker, Git, GitHub, GitHub Actions, systemd, Caddy, Cloudflare |
+| **System Engineering** | Software Architecture, Requirements Engineering, Technical Documentation, System Analysis |
+| **Information Security** | Анализ защищённости, моделирование угроз, анализ уязвимостей, безопасность программных систем |
+| **Data Visualization** | Streamlit, Plotly, Matplotlib, Seaborn |
+| **Additional Development** | C/C++, Kotlin, Android SDK |
+
+### AI / LLM / Automation
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-263759?style=for-the-badge)
+![Automation](https://img.shields.io/badge/Automation-0052CC?style=for-the-badge)
+![API Integration](https://img.shields.io/badge/API_Integration-166AB8?style=for-the-badge)
+![Webhooks](https://img.shields.io/badge/Webhooks-455A64?style=for-the-badge)
+![Telegram](https://img.shields.io/badge/Telegram_Bot_API-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
+
+### Backend & Databases
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge)
+
+### Machine Learning & Data
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
+
+### Engineering & Infrastructure
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Caddy](https://img.shields.io/badge/Caddy-1F88C0?style=for-the-badge&logo=caddy&logoColor=white)
+
+---
+
+
 ##  Технические компетенции
 | Область компетенций        | Технологии и навыки                                                                                                           |
 | -------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
@@ -46,15 +169,7 @@
 | **Системное программирование**    | ![C](https://img.shields.io/badge/C-A8B9CC.svg?style=for-the-badge&logo=C&logoColor=black), ![C++](https://img.shields.io/badge/C++-00599C.svg?style=for-the-badge&logo=C++&logoColor=white), ![GNU BASH](https://img.shields.io/badge/GNU%20Bash-4EAA25.svg?style=for-the-badge&logo=GNU-Bash&logoColor=white)
 | **Android-разработка**    | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF.svg?style=for-the-badge&logo=Kotlin&logoColor=white), ![Android-Studio](https://img.shields.io/badge/Android%20Studio-3DDC84.svg?style=for-the-badge&logo=Android-Studio&logoColor=white), ![IntelliJ](https://img.shields.io/badge/IntelliJ%20IDEA-000000.svg?style=for-the-badge&logo=IntelliJ-IDEA&logoColor=white)  
 
-## Программные-проекты
 
-| Проект | Архитектура и функциональность | Технологий стек | 
-| ----------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ |
-| [**ML Engineering Lab**](https://github.com/trasher88/ml-engineering-lab) | **ML / LLM Engineering · Retrieval / RAG · MLOps**. Модульная архитектура полного исследовательского ML-цикла: сбор и подготовка данных, обучение и сравнительная оценка классических и нейросетевых моделей, построение поисковых пайплайнов BM25 / Vector / Hybrid (RRF), RAG с проверяемыми источниками (provenance). Эксперименты по адаптации Qwen2.5 через SFT/LoRA и DPO. Отдельный эксплуатационный контур: унифицированная оценка качества, диагностика, REST API на FastAPI с демонстрационным backend, Docker, автоматизированное тестирование и CI/CD, MLflow Tracking, воспроизводимая офлайн-демонстрация. | Python · PyTorch · scikit-learn · Transformers · RAG · FastAPI · Docker · MLflow · pytest · GitHub Actions |
-|  **[FinAssist QA Platform](https://github.com/trasher88/finassist-qa-platform)** | **LLM / RAG.** Платформа AI-ассистента: маршрутизация запросов, поиск по базе знаний, интеграция с mock-инструментами, структурированная генерация ответов и автоматизированная оценка качества. | Python · FastAPI · Pydantic · OpenAI API · pytest |
-|  **[DataViz Detective](https://github.com/trasher88/data-viz-detective)** | **Data Engineering / Automation.** Система аналитики рынка вакансий: сбор и нормализация данных через API, хранение в БД, интерактивная визуализация, Telegram-бот и автоматическое обновление. | Python · REST API · SQLite · SQLAlchemy · Streamlit · Plotly |
-|  **[NFL AI Assistant](https://github.com/trasher88/NFL-AI-Assistant)** | **Predictive Analytics / Decision Systems.** Приложение для вероятностного прогнозирования: обработка спортивной статистики, расчёт прогнозов, фиксация предматчевых результатов и контроль воспроизводимости. | Python · Pandas · scikit-learn · SQLite · PySide6|
-|  **[CVE Threat Intelligence Dashboard](https://github.com/trasher88/CVE-Threat-Intelligence-Dashboard)** | **ETL / Monitoring.** Платформа мониторинга уязвимостей: сбор данных NVD, ETL-обработка, анализ критичности и динамики, аналитический дашборд и автоматизированные оповещения.  | Python · NVD API · Pandas · SQLite · Streamlit · Telegram Bot API |
 
 
 
