@@ -11,6 +11,9 @@
   <a href="https://www.linkedin.com/in/ivan-vikulov">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
+  <a href="https://hh.ru/resume/0726947bff117c68c80039ed1f624c797a486f?hhtmFrom=profile">
+    <img src="https://img.shields.io/badge/hh.ru-D6001C?style=for-the-badge&logoColor=white" alt="HeadHunter">
+  </a>
   <a href="https://stepik.org/users/359891546/profile">
     <img src="https://img.shields.io/badge/Stepik-000000?style=for-the-badge&logo=Stepik&logoColor=white">
   </a>
