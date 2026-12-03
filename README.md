@@ -8,15 +8,19 @@
   <a href="https://t.me/trasher_88">
     <img src="https://img.shields.io/badge/Telegram-166ab8?style=for-the-badge&logo=telegram&logoColor=white">
   </a>
+    
   <a href="https://www.linkedin.com/in/ivan-vikulov">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
+  
   <a href="https://hh.ru/resume/0726947bff117c68c80039ed1f624c797a486f?hhtmFrom=profile">
     <img src="https://img.shields.io/badge/hh.ru-D6001C?style=for-the-badge&logoColor=white" alt="HeadHunter">
   </a>
+  
   <a href="https://stepik.org/users/359891546/profile">
     <img src="https://img.shields.io/badge/Stepik-000000?style=for-the-badge&logo=Stepik&logoColor=white">
   </a>
+  
   <br>
   <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Ftrasher88&label=Profile%20views&countColor=%23263759" alt="Visitors">
   </div>
