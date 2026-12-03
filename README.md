@@ -143,7 +143,8 @@
 ---
 
 ## Профессиональный опыт
-**2011–2026 | Государственная организация в сфере информационной безопасности**
+**2011–2026 - Государственная организация в сфере информационной безопасности**
+
 Профессиональный путь: младший специалист → специалист → старший специалист → ведущий специалист.
 
 Основные направления профессиональной деятельности:
@@ -174,19 +175,6 @@
 
 ## Аналитика данных:
 Дополнительные учебные и самостоятельные проекты, демонстрирующие навыки обработки данных, исследовательского анализа, статистических методов и подготовки аналитических выводов.
-<details>
-<summary>Посмотреть проекты</summary>
-
-- [Анализ данных e-commerce маркетплейса Olist](https://github.com/trasher88/olist-ecommerce-analysis)
-- [Анализ надёжности заёмщиков банка](https://github.com/trasher88/Borrower_reliability)
-- [Анализ объявлений о продаже квартир](https://github.com/trasher88/Research_of_apartment_listings)
-- [Анализ тарифов сотовой связи](https://github.com/trasher88/Telecom_data)
-- [Анализ рынка общественного питания](https://github.com/trasher88/Catering_market)
-- [Приоритизация гипотез и анализ A/B-тестов](https://github.com/trasher88/AB_tests)
-
-</details>
-
-
 - [Анализ данных e-commerce маркетплейса Olist](https://github.com/trasher88/olist-ecommerce-analysis/tree/main)
 - [Проект анализа надежности заемщиков банка](https://github.com/trasher88/Borrower_reliability)
 - [Проект анализа объявлений о продаже квартир](https://github.com/trasher88/Research_of_apartment_listings)
