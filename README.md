@@ -39,14 +39,6 @@
 
 Мой инженерный подход - разработка контролируемых, воспроизводимых и сопровождаемых программных решений с понятной архитектурой, документированными интерфейсами и проверяемыми результатами.
 
-## Основные направления деятельности
-### - AI Automation Engineering
-### - Applied AI / LLM Engineering
-### - Python / Backend Engineering
-### - Data Engineering & Automation
-### - Software Quality & Reliability
-
----
 
 ## Инженерные проекты
 
